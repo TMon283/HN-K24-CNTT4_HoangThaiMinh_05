@@ -1,0 +1,13 @@
+openai:
+  api-key: ollama
+  base-url: http://localhost:11434/v1
+  chat:
+    model: qwen2.5:3b
+    temperature: 0.3
+  embedding:
+    model: text-embedding-3-small
+
+database:
+  host: "aws-0-ap-southeast-1.pooler.supabase.com"
+  username: "postgres"
+  password: "Tminh2832006!"

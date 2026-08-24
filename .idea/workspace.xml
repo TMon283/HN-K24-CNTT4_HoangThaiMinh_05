@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9e5b761e-d804-4d08-9430-ba876ce1a779" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules/Hackathon_De05.main.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/build.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/gradle/wrapper/gradle-wrapper.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/gradlew" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/gradlew.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/settings.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/HackathonDe05Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/config/ChatConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/controller/BusTripController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/controller/ChatController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/model/constant/TicketOrderStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/model/entity/BusRoute.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/model/entity/BusTrip.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/model/entity/Passenger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/model/entity/TicketItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/model/entity/TicketOrder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/repository/BusRouteRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/repository/BusTripRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/repository/PassengerRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/repository/TicketItemRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/repository/TicketOrderRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/service/DatabaseInitializeService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/service/RAGService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/service/TicketOrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/java/org/example/hackathon_de05/tools/DemoTool.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/resources/De05_VietXeTravel_ThongTin.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/resources/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Integration_Hackathon_De05-main/src/test/java/org/example/hackathon_de01/HackathonDe01ApplicationTests.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$/Integration_Hackathon_De05-main">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Hackathon_De05" type="f1a62948:ProjectNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3IL6kfoGh8Ej4lE07pO8nNJ0IQz" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gradle.Build Integration_Hackathon_De05-main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.HackathonDe05Application.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/ADMIN/Downloads/Integration_Hackathon_De05-main (1)",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="HackathonDe05Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="Hackathon_De05.main" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.hackathon_de05.HackathonDe05Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9e5b761e-d804-4d08-9430-ba876ce1a779" name="Changes" comment="" />
+      <created>1787531645760</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1787531645760</updated>
+      <workItem from="1787531646934" duration="4387000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
